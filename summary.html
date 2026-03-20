@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Quest - Your Score</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="summary-wrapper">
+        <div class="summary-card">
+            <!-- Congrats Message -->
+            <div class="congrats-section">
+                <h1>🎉 You Did It!</h1>
+                <p id="player-name" class="player-name"></p>
+            </div>
+
+            <!-- Main Stats -->
+            <div class="stats-showcase">
+                <div class="stat-item big-stat">
+                    <div class="stat-value" id="avg-score">0%</div>
+                    <div class="stat-desc">Average Score</div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-value" id="levels-completed">0/12</div>
+                    <div class="stat-desc">Levels Done</div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-value" id="total-time">0s</div>
+                    <div class="stat-desc">Time Spent</div>
+                </div>
+
+                <div class="stat-item">
+                    <div class="stat-value" id="perfect-count">0</div>
+                    <div class="stat-desc">Perfect Scores</div>
+                </div>
+            </div>
+
+            <!-- Achievement Message -->
+            <div id="feedback" class="achievement-section"></div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button onclick="retryGame()" class="btn-retry">Try Again</button>
+                <button onclick="goToHome()" class="btn-home">Go Home</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="puzzles.js"></script>
+    <script src="summary.js"></script>
+</body>
+</html>
+
+

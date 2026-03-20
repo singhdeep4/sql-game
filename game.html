@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Quest - Puzzle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <div class="game-header">
+            <h1>SQL Quest</h1>
+            <div class="nav-buttons">
+                <a href="levels.html" class="btn-small">Back to Levels</a>
+            </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="progress-bar">
+            <div id="progress" class="progress-fill"></div>
+        </div>
+
+        <!-- Main Game Card -->
+        <div class="game-card">
+            <!-- Level Info -->
+            <div class="level-info">
+                <h2 id="level"></h2>
+            </div>
+
+            <!-- Question -->
+            <div class="question-section">
+                <p id="question" class="question-text"></p>
+            </div>
+
+            <!-- Hint Section -->
+            <div class="hint-section">
+                <p id="hint-text" class="hint-text"></p>
+                <button id="hint-btn" onclick="showHint()" class="btn-hint">💡 Need a Hint?</button>
+            </div>
+
+            <!-- Code Editor -->
+            <div class="editor-section">
+                <label for="ans">Write your SQL query:</label>
+                <textarea id="ans" placeholder="SELECT * FROM table WHERE condition;" spellcheck="false"></textarea>
+            </div>
+
+            <!-- Result Section -->
+            <div id="result" class="result"></div>
+            <div id="explanation-text" class="explanation"></div>
+
+            <!-- Action Buttons -->
+            <div class="button-group">
+                <button onclick="check()" class="btn-primary">✓ Submit Query (Ctrl+Enter)</button>
+                <button id="next-btn" onclick="nextLevel()" class="btn-success" style="display:none;">→ Next Level</button>
+                <button onclick="skipLevel()" class="btn-secondary">⊘ Skip Level</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="puzzles.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

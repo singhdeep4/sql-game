@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Quest - Learn SQL Through Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <h1>SQL Quest</h1>
+                <p class="subtitle">Master SQL Through Interactive Puzzles</p>
+            </div>
+
+            <div class="login-content">
+                <p class="description">
+                    Challenge yourself with SQL puzzles covering:
+                </p>
+                <ul class="features-list">
+                    <li>✓ Basic SELECT & WHERE</li>
+                    <li>✓ Complex JOINS (INNER, LEFT, RIGHT)</li>
+                    <li>✓ Set Operations (UNION, INTERSECT)</li>
+                    <li>✓ GROUP BY & Aggregation</li>
+                    <li>✓ Subqueries & Complex Queries</li>
+                    <li>✓ Transactions</li>
+                </ul>
+
+                <div class="form-group">
+                    <label for="name">Enter Your Name:</label>
+                    <input 
+                        id="name" 
+                        type="text" 
+                        placeholder="Your Name" 
+                        maxlength="30"
+                        autofocus
+                    >
+                </div>
+
+                <button onclick="start()" class="btn-start">Start Quest</button>
+            </div>
+
+            <div class="login-footer">
+                <p><small>Test your SQL knowledge and progress through increasingly difficult puzzles!</small></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
